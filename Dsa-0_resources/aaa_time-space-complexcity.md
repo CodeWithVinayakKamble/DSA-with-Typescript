@@ -1,8 +1,8 @@
 # DSA Time and Space complecity
 
-- Big-O(N)
+- O(N)
   - **N** is just the **size of your input** (nums.length—say 10 items vs 1,000,000 items).
-  - **Big-O** - It simply asks: **"When N grows huge, how fast do the steps (Time) and extra memory (Space) grow?"**
+  - **O** - It simply asks: **"When N grows huge, how fast do the steps (Time) and extra memory (Space) grow?"**
 
 ## 1. Time Complexity ("How many steps does my code run?")
 
